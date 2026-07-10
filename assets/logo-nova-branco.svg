@@ -1,0 +1,14 @@
+<svg width="620" height="220" viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#F471B5"/></linearGradient>
+  </defs>
+  <g transform="translate(82,102)">
+    <ellipse rx="46" ry="18" fill="none" stroke="url(#g)" stroke-width="6" transform="rotate(35)"/>
+    <ellipse rx="46" ry="18" fill="none" stroke="url(#g2)" stroke-width="6" transform="rotate(-35)"/>
+    <circle r="12" fill="url(#g)"/>
+    <circle cx="37" cy="26" r="6" fill="#22D3EE"/>
+  </g>
+  <text x="165" y="132" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" letter-spacing="3" font-size="82" fill="#FFFFFF">N<tspan fill="url(#g)">Ø</tspan>VA</text>
+  <text x="169" y="168" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="600" letter-spacing="7" font-size="14" fill="#9A9AB0">TRÁFEGO · MARKETING · IA</text>
+</svg>
